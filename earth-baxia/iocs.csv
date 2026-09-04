@@ -1,0 +1,4 @@
+indicator,type,role
+45.159.48.83,ipv4,attacker-infra
+http://msa.hinet.ink/api.php?action=data_commit,url,c2
+neoqyus2.s3bucket-azure.online,hostname,c2
