@@ -1,0 +1,17 @@
+indicator,type,role
+proposalpub.s3.eu-west-3.amazonaws.com,domain,abused-infra
+213.218.160.89,ipv4,c2
+1263b4ee9c75ee24c4599e7c8c483026138785d34747ff24af5b0430e9cbb4a4,sha256,malware
+5ecb3c73177e9c276577aeb1fd666a8e0d561d3e58283723b63d259610ae5875,sha256,malware
+44609169fa1c9940d277a722f19c2a89e2dec53498ff4a52494092b79f2e8dec,sha256,malware
+caab25526b3bef220dc192bd74fa775eb76aa9d52b4f1aebd2b6394d62100bc7,sha256,malware
+https://vibrbucket.s3.eu-west-3.amazonaws.com/pdf%20file/font-cache.bin,url,abused-infra
+5423593bc7b48829cc154f2f7ee9d95e8b4b072dbdaa38670f6629084fd00c3f,sha256,dropper
+757ce1c82fef69ff7d05b6313f97cdf483ac85d5aa2fbae5defd6d3dbd416bd8,sha256,dropper
+6b49e132d934f2770a6ba5435810a4b43f58569c162a7998df0943811ed3857e,sha256,dropper
+effba6f23d8edaa14aa4ce936626f8badab1946031484a6e5f8f64f36d6ead3e,sha256,dropper
+2a1a5409c9f0f3d466dd47590eff2986fcb5990d1943204a5b04f14ec150f95f,sha256,dropper
+13efd9c28a83d8c2fdac83dd58b82311968540b672e04e4272675d09ad18f398,sha256,dropper
+e729cbdddecb44c91f572c166e2fd53d8b8412d4438fa9c658be4d59f0ab9143,sha256,loader
+https://vibrbucket.s3.eu-west-3.amazonaws.com/pdf%20file/prototypes.zip,url,abused-infra
+https://vibrbucket.s3.eu-west-3.amazonaws.com/pdf%20file/stage2.ps1,url,abused-infra
