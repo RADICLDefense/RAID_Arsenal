@@ -1,0 +1,6 @@
+indicator,type,role
+f56a4bdba7df5bce913720823ad680650eea2d73d7426be9a5a4ac4811f61a08,sha256,malware
+9578155b5c191948bd9c38a197fdc7d3576978304008e8cfa6343ba535f786d6,sha256,webshell
+3635abc0c5a3a01d556683edce5372cf9ffcf4c83f4ab0b6e9d9764bd7c51d7d,sha256,dropper
+solevisible.com,domain,attacker-infra
+http://solevisible.com/bc/windows.exe,url,delivery
