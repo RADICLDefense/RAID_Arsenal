@@ -1,0 +1,3 @@
+indicator,type,role
+http://goodmarket.or.kr/admin/sms/3.html,url,compromised
+cc6824b65756f1c41d3b119fab39219b,imphash,rat
