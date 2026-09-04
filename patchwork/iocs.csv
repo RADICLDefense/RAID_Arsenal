@@ -1,0 +1,10 @@
+indicator,type,role
+lkcert.org,domain,c2
+apps-house.com,domain,c2
+9af7d151c99ee12f811cb5b5d22983e2fdc2f8de452d8686fd3da665caa63308,sha256,malware
+e261f700ad281bdd348503fa02401176f22e5c106b4db7477f0b82a92600ea1d,sha256,malware
+d447a06cba8d3dbe80e09d73dd64576836b258961ee0d3ba56cf26cea7962b49,sha256,loader
+9426c0fc57df4bf81e3e2a4e17d66eace38856c1a3e25aceaafe2c7b6a5d813f,sha256,rat
+F653D4C27A46D2AB69024DBC5BD036964E991076,certificate,code-signing-cert
+http://lkcert.org/khaVLs1rQhmY/DU3p9G2lwBnM.php,url,c2
+49:7e:77:b2:0d:07:e6:37:b1:3b:ba:63:54:bb:86:cf,certificate,code-signing-cert
