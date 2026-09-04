@@ -1,0 +1,4 @@
+indicator,type,role
+dns.qtproxy.xyz,domain,attacker-infra
+qt.qtproxy.xyz,domain,attacker-infra
+www.qtproxy.xyz,domain,attacker-infra
