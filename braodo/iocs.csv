@@ -1,0 +1,16 @@
+indicator,type,role
+https://github.com/dcm1-6626/T-1million/raw/main/t1.zip,url,abused-infra
+https://github.com/dcm1-6626/T-1million/raw/main/t2.zip,url,abused-infra
+https://github.com/dcm1-6626/T-1million/raw/main/t3.zip,url,abused-infra
+https://raw.githubusercontent.com/dcm1-6626/d6626/main/udm.bat,url,abused-infra
+https://github.com/m1-7326/dcm/raw/main/m1n.zip,url,abused-infra
+https://github.com/t1-317/dm/raw/main/t1-317.zip,url,abused-infra
+https://github.com/t1-317/812/raw/main/t1-812.zip,url,abused-infra
+https://github.com/dm1-21726/space/raw/main/dm1.zip,url,abused-infra
+https://raw.githubusercontent.com/up-6626/udt/main/udt.bat,url,abused-infra
+https://raw.githubusercontent.com/up-6626/udm/main/udm.bat,url,abused-infra
+https://tinyurl.com/dcm-t1626,url,delivery
+https://tinyurl.com/dcm-m13726,url,delivery
+https://tinyurl.com/dmt1-731,url,delivery
+https://tinyurl.com/dm1-21726,url,delivery
+f3a8c00f651c28f559c764d0bd8d67ae759df9fe7a38aab8f439b4b8b772e310,sha256,loader
