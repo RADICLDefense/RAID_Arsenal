@@ -1,0 +1,4 @@
+indicator,type,role
+0x1969ab05d67b67fdcaa26240f738ccb077e1cd84,wallet-evm,c2
+24b9ee242f21a73b55f7bb3297eafb33c60840907386b542ed79fc6b72365168,sha256,dropper
+e9544a648d8fbaccd01b8477cf68471d48b89bf93eeacbdf5bba20fd296ff7b5,sha256,dropper
