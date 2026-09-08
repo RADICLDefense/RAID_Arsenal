@@ -574,3 +574,6 @@ data.lotteofficial.org,hostname,c2
 www.learnstore.vip,hostname,c2
 https://majesticla.s3.amazonaws.com/kpfPaeB14h5U,url,abused-infra
 5291d27a8ec1ca1fe80184fdc938ea05d85ce7e8ecf808e5444edb9bbb7ddc1b,sha256,loader
+a43c054aee86d36728a6bdae3f0f7d44c27a4d44025a67b3096d0f15ce501e5d,sha256,loader
+aetlive.s3-us-west-2.amazonaws.com,hostname,abused-infra
+https://aetlive.s3-us-west-2.amazonaws.com/ZnLl3bSc4Y282,url,abused-infra
