@@ -1,0 +1,14 @@
+indicator,type,role
+cdn.nerat.cc,hostname,c2
+connect.ne-rat.xyz,hostname,c2
+web.ne-rat.xyz,hostname,c2
+196.251.107.216,ipv4,c2
+nerat.cc,domain,attacker-infra
+ne-rat.xyz,domain,attacker-infra
+7457bf65369f2373009766e17f5d919b.site,domain,attacker-infra
+ceae689f2ef6d4f9083bc152abff476c.cyou,domain,attacker-infra
+https://cdn.nerat.cc/installer/widdow.jar,url,delivery
+web-test.ne-rat.xyz,hostname,attacker-infra
+89.125.48.133,ipv4,c2
+89.125.37.79,ipv4,delivery
+se-cdn.ru,domain,attacker-infra
