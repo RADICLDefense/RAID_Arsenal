@@ -1,0 +1,5 @@
+indicator,type,role
+d466f045c2c3b3733b754344012e1a2b59d0ca27f0f015afcf35cd9b6e959588,sha256,malware
+4ca05a12c2a3e48d34de3d38df69f1563034cf642ee8d17b39aceb524e422c84,sha256,malware
+f8dcfeb6f860926ea37cc88c09e684fd,imphash,malware
+http://www.uxtramine.org/proxy/api.php,url,c2
