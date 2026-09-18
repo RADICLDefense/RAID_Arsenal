@@ -1,0 +1,13 @@
+indicator,type,role
+82.221.136.26,ipv4,attacker-infra
+slingshotaerospace.net.christianauctionhouse.com,hostname,c2
+christianauctionhouse.com,domain,attacker-infra
+uspto-secure.com,domain,attacker-infra
+internalrevenue-taxation.com,domain,attacker-infra
+platnosc-uprp.com,domain,attacker-infra
+creditbanks.net,domain,attacker-infra
+eazyfinance.xyz,domain,attacker-infra
+eazy-credit.xyz,domain,attacker-infra
+zenkokuyushi.com,domain,attacker-infra
+yushi-zenkoku.xyz,domain,attacker-infra
+document-atlas-aerospace.site,domain,attacker-infra
