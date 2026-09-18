@@ -1,0 +1,9 @@
+indicator,type,role
+30min-ziprecruiter.com,domain,attacker-infra
+30min-ziprecruiterhr.com,domain,attacker-infra
+30minziprecruiterhr.net,domain,attacker-infra
+30min-smartsight.com,domain,attacker-infra
+30minmeeting-quality.com,domain,attacker-infra
+30min-ergmeeting.net,domain,attacker-infra
+30min-ergmeeting.com,domain,attacker-infra
+30minmeetinghr.com,domain,attacker-infra
