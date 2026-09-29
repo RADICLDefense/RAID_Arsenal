@@ -484,3 +484,9 @@ f642327f8bfd83f2aa5ac1e9ccdf30ce1a61cd85acb6f33f25031276b49db4c8,sha256,malware
 15b8e53b2da521cb17e5957b427b2d9dd8bf5421f06fc6d880d5eee2468b047b,sha256,lure
 60e7f9ef3d00c861fb8dbfc14b2d9a221e54fac9adb365b4c38475965be75542,sha256,payload
 https://dmtn-tv.net/c26bfdb7-9d8d-5112-b0ca-52773be2ed3b,url,c2
+tridontoq.com,domain,c2
+brionter.com,domain,c2
+trindastal.com,domain,delivery
+mirtona.com,domain,delivery
+oblionts.com,domain,delivery
+hugocpa.net,domain,delivery
