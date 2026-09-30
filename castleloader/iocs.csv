@@ -1,13 +1,4 @@
 indicator,type,role
-crewllovekorps.com,domain,c2
-novayastaruxa.com,domain,c2
-kevinnotanother.com,domain,c2
-162.33.177.87,ipv4,c2
-91.92.242.198,ipv4,c2
-178.16.52.126,ipv4,c2
-95.133.228.66,ipv4,c2
-173.44.141.221,ipv4,c2
-0f50a12880b8d185f063e177ea75cd0bd0ade3053ce4c5dcde57a5fe656ee6bf,sha256,malware
 sedaliarealty.net,domain,c2
 173.44.141.59,ipv4,c2
 eca03a7a2af5d410d65efb095cca22ccd94cf17a04caf41d808ec5bcecfde0b5,sha256,payload
@@ -24,12 +15,6 @@ finger.linkedby.org,hostname,c2
 finger.linkedwiz.com,hostname,c2
 finger.teamsvoiceenterprise.com,hostname,c2
 finger.tronscaner.net,hostname,c2
-crewlkorpinew.com,domain,c2
-staruxasosiska.com,domain,c2
-zolotcemoe.com,domain,c2
-95.133.228.41,ipv4,c2
-95.133.228.65,ipv4,c2
-95.133.230.188,ipv4,c2
 a4bd18e323341236dfa4af599ce5f96da4cae1d49cbbdcf19f76177f3870c7f7,sha256,loader
 acaa397b6b620447a9f7fc9ab4487f350ba20f479f6589093994075bf65b77a7,sha256,loader
 df9d3212b6d870f371f76f46241a8b1dcfec095b183f20088e525129e23c3b8c,sha256,loader
@@ -75,8 +60,6 @@ c3b4b14e930b6554df5202ec1f531097fac5d61b9f49326c732f1e6912e2c4d1,sha256,payload
 bd13addf9b3c27984f55b5e8a9637c7fef27050f9f384efa87691a5a3aadb00f,sha256,payload
 1e1af8513b5e27beab87501b30c9c8758d369bdb8a383b6122493ef0db6c658a,sha256,payload
 317bdcc6c2b856e6ecd9c2991425a636b6f63ae29dd07fc5fa17fbf23fa47cfc,sha256,payload
-ee2d34ac98eaf1451d19fdc99f0bb52db1db60f71933a91f5655af0703ff2464,sha256,malware
-22796f9c654f6331d19703a7ad86489e4bb24326cea0cb5e88d73d8959f201a5,sha256,malware
 bc5acbd1d1d4c0ca2ba9ea577f7652288408619ab2dc9326b148a2fbc372b8ee,sha256,payload
 e4e4ae1b5f6b4344ed2fba835f6d13505d022b3881157b581d5911396cfc6047,sha256,loader
 be999b92f02113cf55aa7a8900bd1c36f228a88374273213579d84025ea842da,sha256,loader
