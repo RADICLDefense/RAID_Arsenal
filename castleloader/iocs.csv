@@ -762,7 +762,7 @@ a459cc80f8ad88b4e68b4ba073d2a4d7b34ca1072c1201551a09ae8ccd8dd8f6,sha256,malware
 grillmasterchef.com,domain,delivery
 twitmerklend.com,domain,delivery
 elrianda.com,domain,delivery
-eatcullt.com,domain,delivery
+eatcullt.com,domain,c2
 poistop.com,domain,c2
 https://grillmasterchef.com/13c37d23-10c7-500c-97b9-e4f96151140a,url,delivery
 https://grillmasterchef.com/90e4a147-1234-505c-a024-062e543b5df8/timer6,url,delivery
@@ -777,3 +777,4 @@ https://poistop.com/b03f2267-bcc3-5374-a99b-a1537a7341f5/v1,url,c2
 02f300d94c8f79c4f63997cf687a72a9531193368c203d8f5a96f9daf651a4a1,sha256,payload
 himateji.com,domain,c2
 https://himateji.com/5d2eba85-4fe1-5f2f-9863-f2feab5ee670/v3/,url,c2
+https://eatcullt.com/b03f2267-bcc3-5374-a99b-a1537a7341f5/v1,url,c2
