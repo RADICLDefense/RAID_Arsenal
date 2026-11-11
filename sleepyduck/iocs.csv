@@ -1,2 +1,4 @@
 indicator,type,role
 216.126.231.122,ipv4,c2
+http://107.189.27.223:3000/amd64,url,delivery
+http://107.189.27.223:3000/arm64,url,delivery
