@@ -1,0 +1,6 @@
+indicator,type,role
+my-github.com,domain,lure
+github.my-github.com,domain,lure
+api.my-github.com,domain,lure
+ghassets.my-github.com,domain,lure
+collector.my-github.com,domain,lure
