@@ -1,0 +1,4 @@
+indicator,type,role
+stellarcedar.live,domain,c2
+api.stellarcedar.live,hostname,c2
+down.stellarcedar.live,hostname,delivery
