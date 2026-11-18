@@ -34,3 +34,14 @@ e3bb70521498b9fe575d52678c25595134e7a6fea7c91cea7b3cda443df1f004,sha256,malware
 3b6bac2a0b0a019e8150037a41c0177bd4a6f5375fccaccd0e349e8afd3aad80,sha256,payload
 166.88.134.75,ipv4,c2
 91.218.183.174,ipv4,c2
+71c8f13a01c1bd48ac657931589495d0ca2332286d58a5d2f711c81343480d43,sha256,malware
+0x5f87b5975f87b59768656c6c6f6970626f742121,wallet-evm,c2
+103.179.143.219,ipv4,c2
+23.27.13.72,ipv4,c2
+103.179.142.155,ipv4,c2
+hook-server-beta.vercel.app,hostname,c2
+hook-server2.vercel.app,hostname,c2
+lcarus-shipping-backend-ce6c088c70be.herokuapp.com,hostname,c2
+log-server-49336.firebaseapp.com,hostname,attacker-infra
+95.135.181.84,ipv4,c2
+0x5f87b5545f87b55468656c6c6f6970626f742121,wallet-evm,c2
