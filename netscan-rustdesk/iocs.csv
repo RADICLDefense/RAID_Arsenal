@@ -1,2 +1,3 @@
 indicator,type,role
 5.252.177.85,ipv4,c2
+A21220CCDCF4A6C2A38EF235F26B75A7A05F4624,certificate,code-signing-cert
