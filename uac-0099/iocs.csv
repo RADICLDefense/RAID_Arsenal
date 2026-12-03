@@ -8,8 +8,8 @@ fb211db793a58d54f92fcb664cf902afb7da780b07fc1e6534ba508957e753e3,sha256,dropper
 5777434fe5f9cb91da558644118c5d88b53a000f68c7a6563c19f909b10ea50e,sha256,loader
 054c88b4c2ec1acb985bc9d25e4ca0bfc24d9ed4e0da9259ca4fb1ed7db93794,sha256,backdoor
 68c832b48cb599704df16ce61d4d1e8c017e83707bdae47c84ec6576e639bc1d,sha256,backdoor
-https://cutt.ly/aytRJEF3,url,delivery
-https://2117.filemail.com/api/file/get?filekey=774U9Nm79EU3_dHZDs3CitDAmI6oskpQnUCnWzd3n5AXfw_bhY7lLcmAp1lCJEEktqLjJQYU-2I,url,delivery
+https://cutt.ly/aytRJEF3,url,abused-infra
+https://2117.filemail.com/api/file/get?filekey=774U9Nm79EU3_dHZDs3CitDAmI6oskpQnUCnWzd3n5AXfw_bhY7lLcmAp1lCJEEktqLjJQYU-2I,url,abused-infra
 https://cdn.imageurlgenerator.com/uploads/9de14156-2ffc-4e8d-bdb7-7dc355233123.zip,url,delivery
 https://cdn.imageurlgenerator.com/uploads/7e1ec37a-82d8-48df-ac24-bb35a769235a.txt,url,delivery
 7dc255a229bffc53f3c20e45fa79c8c9bd1171ee582f03ecad0a0cdf5fa27081,sha256,lure
@@ -17,4 +17,4 @@ de28086501ff7873481fb42161ecdac6fd485e85ee243d54033ab46941d1cf84,sha256,lure
 https://reports.sudmedkiev.com.ua/files/completeanswers/148,url,delivery
 sudmedkiev.com.ua,domain,attacker-infra
 reports.sudmedkiev.com.ua,hostname,attacker-infra
-06d17a72c9037afbe65178aa8a595c3dbf75,certificate,attacker-infra
+06d17a72c9037afbe65178aa8a595c3dbf75,certificate,code-signing-cert
