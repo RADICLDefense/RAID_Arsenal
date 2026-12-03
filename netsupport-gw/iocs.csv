@@ -270,7 +270,7 @@ salfetka.anix-to.com,domain,attacker-infra
 sbnsdns.beer,domain,c2
 sdnssmdf-js.beer,domain,c2
 seal.369bbqsifangonline.com,domain,attacker-infra
-sedaliarealty.net,domain,attacker-infra
+sedaliarealty.net,domain,c2
 selopik.net,domain,c2
 servicioselectricosindustriales.com,domain,compromised
 sespk.com,domain,compromised
@@ -384,7 +384,6 @@ ns2.emailverification.info,hostname,attacker-infra
 194.180.191.94,ipv4,c2
 212.34.142.145,ipv4,c2
 216.158.95.180,ipv4,c2
-23.94.252.7,ipv4,c2
 45.88.78.71,ipv4,c2
 45.89.60.92,ipv4,c2
 45.95.233.59,ipv4,c2
