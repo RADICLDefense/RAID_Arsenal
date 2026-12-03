@@ -6,12 +6,9 @@ admin.plixaroo.com,domain,c2
 144.172.116.30,ipv4,c2
 804b2f83b76093994d6a11944544d54ce334adfb0443a23bfed9ad7195c977d5,sha256,loader
 01c210eef324136c136f70972507e9bfb3bbde5a3aa20b063d92208c3b0c4614,sha256,loader
-7903eb911b1bd62ca50903b7f5dffd3b,md5,malware
-9cdbe88a971c33a664445a238177a850,md5,malware
 http://core-bambulab.com/tKKHw00PkXCIDXs,url,c2
 http://core-bambulab.com/podcasts.css,url,c2
 8f9595e3ead7e3fd27d4020de24d47a9776d91d297702d04efe048376369e237,sha256,backdoor
-169.150.221.147,ipv4,c2
 45.83.181.13,ipv4,c2
 jlonghardware.com,domain,c2
 b7430d3f7ba1221edfe4554a44a263772d93cb7278c6245c9ea996d69b6c2e99,sha256,malware
