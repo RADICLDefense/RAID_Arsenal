@@ -3,7 +3,7 @@ indicator,type,role
 0x2a9c2c7c6b3c64eecaf89e2f473d3bdf9679041d,contract-evm,c2
 0x4dce5d545e6a83aec6954413100de8131b99a3b3,contract-evm,c2
 0x5e801fcd42a80f6c0c8e09b0267c91df0e67d101,contract-evm,c2
-0x6936edc505501EBB2F202C985a021a06f1c10C9E,contract-evm,c2
+0x6936edc505501ebb2f202c985a021a06f1c10c9e,contract-evm,c2
 0x77c08d8a4eab268fd5728ae8fe41b1fde52967df,contract-evm,c2
 0x7cc3cfc1ac007b8c6566fd2c7419b15a75473468,contract-evm,c2
 0xa6002d8cf3a9f6d18334a62dbd58044bd1965efa,contract-evm,c2
@@ -29,7 +29,7 @@ https://thepullmanfolkestone.com/z2eweow-we.exe,url,delivery
 bc1phpyljll0vkjaukl33mmxfgcn030fe3rr3kt3lx9tvel7pap72rcsg5shm0,wallet-btc,payout-wallet
 bc1qjmmnmjl54c8fzv8s4uvfsklgxe5hwe94kqaxh2,wallet-btc,payout-wallet
 XnbXJUXVRHXP6ejoieGzReP9GTFGvtkEjG,wallet-dash,payout-wallet
-0x8C9C95A830b7E7e86f2f12DB88e911499A6f695f,wallet-evm,payout-wallet
+0x8c9c95a830b7e7e86f2f12db88e911499a6f695f,wallet-evm,payout-wallet
 LLSz2i1z6cjdqP34P6n78fCmpEoNAXFEu6,wallet-ltc,payout-wallet
 MWYxRmLZctVa7QcgiWemXGpvWc4drZBEPj,wallet-ltc,payout-wallet
 TPtJCKJJDbLLPE7Mo9CZHw9RVWKV1hXcJJ,wallet-trx,payout-wallet
