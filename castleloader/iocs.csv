@@ -842,3 +842,7 @@ f3debcdeeaec6a3f9758c553b9ef863812fe99798d596d58f9bff064cc3a7647,sha256,loader
 f5b3ed464e8d5f719ed86e6e770f142222a01d011d4f6c453a7afe6c360a2647,sha256,loader
 f83cf4bd97195a713dd893aed1f9a56cfbc0d72e57ee6407a4fe0f7c91397d74,sha256,loader
 f9f058f0aba309549f36f88b0e5718da457478a7241051ec5a2ad0ae577eb746,sha256,loader
+pritue.pritue.com,hostname,delivery
+167.99.13.21,ipv4,delivery
+pritue.com,domain,lure
+104.248.232.173,ipv4,c2
