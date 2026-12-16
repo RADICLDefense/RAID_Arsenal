@@ -4,3 +4,9 @@ github.my-github.com,domain,lure
 api.my-github.com,domain,lure
 ghassets.my-github.com,domain,lure
 collector.my-github.com,domain,lure
+1a1ceb064c498b3e2c1e6e01da5ab6f48e015644ce02a4ef99dc898474a13f94,sha256,stealer
+http://193.32.204.199:8080/?c=p16n,url,c2
+http://193.32.204.199:8080/c2/,url,c2
+http://193.32.204.199:8080/?c=ssh19,url,c2
+8b242c7af2402aefb827b6f974eeb1337ea79444f13b126793d35e4892b8d474,sha256,stealer
+http://193.32.204.199:8080/?c=auto_20261014,url,c2
