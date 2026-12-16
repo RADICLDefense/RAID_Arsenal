@@ -1,0 +1,4 @@
+indicator,type,role
+e993e8b105abe6bda7ae5ead2b4519ac6517cd8508f995ffd37b67b08035a00d,sha256,stealer
+apigraf.space,domain,c2
+https://apigraf.space/collect,url,c2
