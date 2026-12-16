@@ -1,0 +1,4 @@
+indicator,type,role
+7c96b6d91d08426f11e42a34d99f0ac718797fed1485e7591720b30b6d531021,sha256,stealer
+96.62.224.135,ipv4,c2
+http://96.62.224.135/,url,c2
